@@ -56,3 +56,5 @@ ESP-Drone/**/managed_components/
 ESP-Drone/Firmware-backup/
 ESP-Drone/**/compile_commands.json
 ESP-Drone/**/*.map
+config.bat
+node_modules
